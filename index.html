@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GetTrumpMemes - THE ONLY OFFICIAL Trump MEME</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 顶部通知栏 -->
+    <div class="top-notification">
+        <div class="notification-content">
+            <span class="notification-badge">NEW!!!</span>
+            <span class="notification-text">President's Giveaway - Claim your free Trump Tokens</span>
+            <a href="#" class="notification-link">Claim now</a>
+        </div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">GetTrumpMemes</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#contract">Contract Address</a></li>
+                <li><a href="#how-to-buy">How to Buy</a></li>
+                <li class="nav-dropdown">
+                    <a href="#more">More <span class="dropdown-arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#allocation">Allocation</a></li>
+                        <li><a href="#faqs">FAQs</a></li>
+                        <li><a href="#dinner">Dinner</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#privacy">Privacy</a></li>
+                        <li><a href="#terms">Terms</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">THE ONLY</span>
+                    <span class="title-line">OFFICIAL</span>
+                    <span class="title-line highlight">TrumP MEME</span>
+                </h1>
+                <p class="hero-subtitle">Join the Trump Community. This is History in the Making!</p>
+                <div class="hero-image-container">
+                    <div class="trump-image-placeholder">
+                        <div class="fist-icon">👊</div>
+                        <p>"Celebrate Our Win & Have Fun!"</p>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn-primary btn-large" id="buyDebitBtn">
+                        BUY NOW WITH DEBIT CARD
+                    </button>
+                    <button class="btn-primary btn-large" id="buyCryptoBtn">
+                        BUY NOW WITH CRYPTO
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 合约地址区域 -->
+    <section id="contract" class="contract-section">
+        <div class="container">
+            <h2 class="section-title">Contract Addresses</h2>
+            <div class="contract-cards">
+                <div class="contract-card">
+                    <h3>Solana Contract Address</h3>
+                    <div class="contract-address-box">
+                        <code class="contract-address" id="solanaAddress">6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN</code>
+                        <button class="copy-btn" data-address="6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN">
+                            <span class="copy-text">Copy Address</span>
+                            <span class="copied-text" style="display: none;">Copied!</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="contract-card">
+                    <h3>TRON Contract Address</h3>
+                    <div class="contract-address-box">
+                        <code class="contract-address" id="tronAddress">TXZQuyCasxN42bjAcYpP2xwYVMCF6gHBnv</code>
+                        <button class="copy-btn" data-address="TXZQuyCasxN42bjAcYpP2xwYVMCF6gHBnv">
+                            <span class="copy-text">Copy Address</span>
+                            <span class="copied-text" style="display: none;">Copied!</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 卡片展示区域 -->
+    <section class="cards-section">
+        <div class="container">
+            <div class="cards-grid">
+                <div class="fight-card">
+                    <div class="card-content">
+                        <h3>FIGHT FIGHT FIGHT</h3>
+                    </div>
+                </div>
+                <div class="fight-card">
+                    <div class="card-content">
+                        <h3>JOIN THE COMMUNITY</h3>
+                    </div>
+                </div>
+                <div class="fight-card">
+                    <div class="card-content">
+                        <h3>$TRUMP</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUMP介绍区域 -->
+    <section class="trump-intro-section">
+        <div class="container">
+            <h2 class="section-title-large">TRUMP: THE CRYPTO PRESIDENT</h2>
+            <p class="section-subtitle">A Community Celebrating Courage & Strength</p>
+            <div class="intro-content">
+                <div class="intro-text">
+                    <h3>FIGHT FACTS: The Trump Card with a Winning Attitude</h3>
+                    <div class="fight-facts">
+                        <div class="fact-item">
+                            <h4>FIGHT FACT 1</h4>
+                            <p>This is the only Official Trump Card by President Donald J. Trump</p>
+                        </div>
+                        <div class="fact-item">
+                            <h4>FIGHT FACT 2</h4>
+                            <p>It's the ultimate digital collector's card for true Patriots and Trump fans!</p>
+                        </div>
+                        <div class="fact-item">
+                            <h4>FIGHT FACT 3</h4>
+                            <p>Celebrating Courage: A collectible card that captures a historical moment with Trump's Winning Spirit.</p>
+                        </div>
+                        <div class="fact-item">
+                            <h4>FIGHT FACT 4</h4>
+                            <p>Trump Fight Card: Start collecting now. Have Fun!</p>
+                        </div>
+                    </div>
+                    <p class="intro-note">$TRUMP are now freely tradeable on the blockchain.</p>
+                    <p class="intro-story">
+                        On July 13, 2024, President Trump faced death and came up fighting! With his fist in the air and the iconic battle cry FIGHT FIGHT FIGHT, President Trump showed the world what a LEADER is made of. His strength and courage ignited a movement becoming the most memorable meme of the century.
+                    </p>
+                    <p class="intro-story">
+                        Now, you can get your piece of history. This Trump Meme celebrates a leader who doesn't back down, no matter the odds. Join the Trump Community - we're all about fighting for what matters.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 分配区域 -->
+    <section id="allocation" class="allocation-section">
+        <div class="container">
+            <h2 class="section-title">Allocation</h2>
+            <p class="allocation-description">
+                There are 200 million $TRUMP available on day one and will grow to a total of 1 billion $TRUMP over three years. Each group's allocation are released on their own schedule over 3 years.
+            </p>
+            <div class="allocation-chart-placeholder">
+                <p>Allocation Chart</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 如何购买区域 -->
+    <section id="how-to-buy" class="how-to-buy-section">
+        <div class="container">
+            <h2 class="section-title-large">Buy Now with a Debit Card or Crypto!</h2>
+            <div class="payment-methods">
+                <div class="payment-icon">🍎</div>
+                <div class="payment-icon">💳</div>
+                <div class="payment-icon">💳</div>
+                <div class="payment-icon">💵</div>
+                <div class="payment-icon">💲</div>
+                <div class="payment-icon">ⓢ</div>
+            </div>
+            <button class="btn-primary btn-large">BUY NOW</button>
+            
+            <div class="buy-steps">
+                <h3>Buy Easily with Moonshot</h3>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h4>Create a Wallet</h4>
+                        <ul>
+                            <li>Download Phantom or your wallet of choice from the App Store or Google Play for free.</li>
+                            <li>Desktop users: Install the Google Chrome extension by visiting Phantom.</li>
+                        </ul>
+                        <button class="btn-secondary">GET PHANTOM</button>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h4>Get Some SOL</h4>
+                        <ul>
+                            <li>Fund your wallet with SOL to swap for $TRUMP</li>
+                            <li>Buy SOL directly on Phantom, transfer from another wallet, or purchase on an exchange and send it to your wallet.</li>
+                        </ul>
+                        <button class="btn-secondary">BUY SOL</button>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h4>Go to Raydium</h4>
+                        <ul>
+                            <li>Connect your wallet to Raydium.</li>
+                            <li>Paste the $TRUMP address, select trade, and confirm.</li>
+                            <li>Sign the wallet signature prompt on Phantom.</li>
+                        </ul>
+                        <button class="btn-secondary">CONNECT RAYDIUM</button>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <h4>Swap for $TRUMP</h4>
+                        <ul>
+                            <li>Use your SOL to trade for $TRUMP</li>
+                        </ul>
+                        <button class="btn-secondary">SWAP NOW</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 社区区域 -->
+    <section class="community-section">
+        <div class="container">
+            <h2 class="section-title-large">Join the Trump Meme Community!</h2>
+            <div class="community-content">
+                <div class="community-text">
+                    <h3>Mission</h3>
+                    <p>
+                        This is YOUR chance to join a community that's all about fighting for what matters. The TRUMP Meme encourages a culture of success & optimism to make the world a better place. Go TRUMP! 👊
+                    </p>
+                </div>
+                <div class="community-image-placeholder">
+                    <div class="community-icon">👊</div>
+                </div>
+            </div>
+            <div class="community-cta">
+                <h2>JOIN TRUMP'S SPECIAL COMMUNITY.</h2>
+                <h2>$TRUMP</h2>
+                <h2>OWN A PIECE OF HISTORY.</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ区域 -->
+    <section id="faqs" class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3 class="faq-question">Is this an official Trump product?</h3>
+                    <div class="faq-answer">
+                        <p>Yes, this is the only Official Trump Meme, by President Donald J. Trump.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">What is the official contract address and symbol for the Trump Meme?</h3>
+                    <div class="faq-answer">
+                        <p><strong>You can find $TRUMP on Solana here:</strong></p>
+                        <p>CA: 6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN</p>
+                        <p>Symbol: $TRUMP</p>
+                        <p><strong>You can find $TRUMP on TRON Here:</strong></p>
+                        <p>CA: TXZQuyCasxN42bjAcYpP2xwYVMCF6gHBnv</p>
+                        <p>Symbol: $TRUMP</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">How can I get Trump Memes?</h3>
+                    <div class="faq-answer">
+                        <p>Moonshot is the easiest way. Users sign up with an email address, can deposit with Apple Pay, debit card, credit card, Venmo, Solana/USDC, and receive your $TRUMP within minutes.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">What is a meme?</h3>
+                    <div class="faq-answer">
+                        <p>Merriam-Webster's meme noun: 1: an idea, behavior, style, or usage that spreads from person to person within a culture.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Why do I need to perform KYC/AML when I buy on Moonshot?</h3>
+                    <div class="faq-answer">
+                        <p>Moonshot uses services like "MoonPay" that allow the customer to purchase Trump Memes with major USD payment methods or other digital assets, subject to sanctions checks, AML / CFT and anti-fraud controls. Once a customer "Buy Order" has been properly authorized, the purchasers will receive their Trump Memes in the wallet address nominated by the customer.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Which blockchain network are the Trump Memes minted?</h3>
+                    <div class="faq-answer">
+                        <p>Solana</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">What are the Trump Memes?</h3>
+                    <div class="faq-answer">
+                        <p>Trump Memes are fungible crypto assets created and tracked on the Solana blockchain. You can now also find $TRUMP on the TRON Blockchain.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">What else should I know?</h3>
+                    <div class="faq-answer">
+                        <p>Please find important disclosures about the Trump Meme here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Trump Meme Logo</h3>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#how-to-buy">How to Buy</a>
+                    <a href="#contact">Contact Us</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link">X</a>
+                </div>
+            </div>
+            <div class="footer-disclaimer">
+                <p>
+                    Trump Memes are intended to function as an expression of support for, and engagement with, the ideals and beliefs embodied by the symbol "$TRUMP" and the associated artwork, and are not intended to be, or to be the subject of, an investment opportunity, investment contract, or security of any type. GetTrumpMemes.com is not political and has nothing to do with any political campaign or any political office or governmental agency. See Terms & Conditions Here, See Card Allocation Here
+                </p>
+                <p>
+                    "TRUMP" is a registered trademarks of DTTM Operations LLC. This product is not distributed or sold by Donald J. Trump, The Trump Organization or any of their respective affiliates or principals. Celebration Cards LLC uses the "TRUMP" name and the name, image and likeness of Donald J. Trump pursuant to the terms of a limited license agreement which may be terminated or revoked according to its terms. Fight Fight Fight LLC will never call, text, email or otherwise contact you to request your personal information. Please be careful.
+                </p>
+                <p class="footer-copyright">© 2025 Fight Fight Fight LLC. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 购买模态框 -->
+    <div id="buyModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Buy $TRUMP</h2>
+            <div class="modal-body">
+                <p>购买功能将集成 Moonshot 或其他支付服务</p>
+                <button class="btn-primary">继续购买</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
