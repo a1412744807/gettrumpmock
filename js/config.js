@@ -38,12 +38,22 @@ const CONTRACTS = {
     WBNB: '0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c',
     
     // Token address (PLACEHOLDER - Replace with actual TRUMP token address)
-    // This is a placeholder address - MUST be replaced with real token address
+    // ⚠️ WARNING: This is a placeholder address - MUST be replaced with real token address
+    // ⚠️ Transactions will FAIL until this is updated with the actual contract address
     TOKEN: '0x0000000000000000000000000000000000000000',
     
     // Token symbol and decimals
     TOKEN_SYMBOL: 'TRUMP',
     TOKEN_DECIMALS: 18
+};
+
+// UI Configuration
+const UI_CONFIG = {
+    // Gas reserve to keep for transaction fees (in BNB)
+    GAS_RESERVE: 0.01,
+    
+    // Quote update debounce delay (in milliseconds)
+    QUOTE_DEBOUNCE_DELAY: 500
 };
 
 // Slippage tolerance presets (in percentage)
@@ -108,6 +118,7 @@ if (typeof module !== 'undefined' && module.exports) {
         ROUTER_ABI,
         TOKEN_ABI,
         ERROR_MESSAGES,
-        SUCCESS_MESSAGES
+        SUCCESS_MESSAGES,
+        UI_CONFIG
     };
 }

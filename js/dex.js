@@ -206,14 +206,15 @@ class DEXController {
             } else {
                 this.clearQuote();
             }
-        }, 500);
+        }, UI_CONFIG.QUOTE_DEBOUNCE_DELAY || 500);
     }
 
     // Set maximum amount
     setMaxAmount() {
         if (walletManager.balance) {
-            // Reserve some BNB for gas
-            const maxAmount = Math.max(0, parseFloat(walletManager.balance) - 0.01);
+            // Reserve gas for transaction fees (configurable)
+            const gasReserve = UI_CONFIG.GAS_RESERVE || 0.01;
+            const maxAmount = Math.max(0, parseFloat(walletManager.balance) - gasReserve);
             const swapInput = document.getElementById('swapInput');
             if (swapInput) {
                 swapInput.value = maxAmount.toFixed(4);
