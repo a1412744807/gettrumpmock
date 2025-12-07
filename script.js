@@ -6,6 +6,21 @@ document.addEventListener('DOMContentLoaded', function() {
     initModals();
     initSmoothScroll();
     initAnimations();
+    
+    // Setup wallet event callbacks
+    window.onAccountChanged = function(address) {
+        console.log('Account changed:', address);
+        if (window.dexController) {
+            window.dexController.updateUIState();
+        }
+    };
+    
+    window.onWalletDisconnected = function() {
+        console.log('Wallet disconnected');
+        if (window.dexController) {
+            window.dexController.updateUIState();
+        }
+    };
 });
 
 // 导航栏功能
@@ -121,6 +136,7 @@ function initFAQ() {
 function initModals() {
     const buyDebitBtn = document.getElementById('buyDebitBtn');
     const buyCryptoBtn = document.getElementById('buyCryptoBtn');
+    const openDexBtn = document.getElementById('openDexBtn');
     const buyModal = document.getElementById('buyModal');
     const modalClose = document.querySelector('.modal-close');
     
@@ -154,6 +170,15 @@ function initModals() {
     
     if (buyCryptoBtn) {
         buyCryptoBtn.addEventListener('click', openModal);
+    }
+
+    // Open DEX modal
+    if (openDexBtn) {
+        openDexBtn.addEventListener('click', function() {
+            if (window.dexController) {
+                window.dexController.open();
+            }
+        });
     }
     
     if (modalClose) {
